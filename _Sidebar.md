@@ -1,5 +1,5 @@
 Índice:
-- [Identificación de los elementos de un programa informático]().
+- [Identificación de los elementos de un programa informático](https://github.com/jpexposito/comenzado-con-java/wiki/Identificaci%C3%B3n-de-los-elementos-de-un-programa-inform%C3%A1tico).
 - [Utilización de objetos]().
 - [Uso de estructuras de control]().
 - [Desarrollo de clases]().
