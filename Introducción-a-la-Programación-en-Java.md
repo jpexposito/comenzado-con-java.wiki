@@ -223,7 +223,7 @@ El **índice PYPL** es una página que mide la popularidad de todos los *lenguaj
 
 ### 1.5.3. GitHut 
 
-**GitHut** cuenta y agrupa por lenguaje de programación el número de proyectos subidos a la plataforma de desarrollo *GitHub*[^5]. 
+**GitHut** cuenta y agrupa por lenguaje de programación el número de proyectos subidos a la plataforma de desarrollo *GitHub*. 
 
 [Ranking GitHut](http://githut.info/)
 
