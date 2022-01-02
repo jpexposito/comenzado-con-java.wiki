@@ -35,34 +35,62 @@ innovaciones muy importantes en la plataforma.
 
 En la siguiente tabla se muestra el histórico de versiones de Java:
 
-¡¡INTRODUCIR TABLA!!
+Version | Release
+--- | ---
+JDK Beta  | 1995 
+JDK 1.0 January | 1996
+JDK 1.1 February  | 1997
+J2SE 1.2 | December 1998
+J2SE 1.3 | May 2000
+J2SE 1.4 | February 2002
+J2SE 5.0 | September 2004
+Java SE 6 | December 2006
+Java SE 7 | July 2011
+Java SE 8 |  (LTS) March 2014
+Java SE 9 | September 2017
+Java SE 12 | March 2019
+Java SE 16 | March 2021
+Java SE 18 | March 2022
+Java SE 19 | September 2022
+Java SE 20 | March 2023
+Java SE 21 (LTS) | September 2023
 
 Más información sobre la evolución de las versiones de Java: [https://en.wikipedia.org/wiki/Java_version_history ](https://en.wikipedia.org/wiki/Java_version_history).
 
-A partir de la salida al mercado de la versión Java SE 9 se produce un cambio en las versiones de Oracle. La versión de Java SE 8 pasa a ser LTS. Una versión de Java LTS o Long Term Support significa que Oracle garantiza que te dará soporte y actualizaciones para la versión durante 3 años, en cambio, para las versiones que no son LTS, Oracle dará soporte por tan solo 6 meses. 
+___A partir de la salida al mercado de la versión Java SE 9 se produce un cambio en las versiones de Oracle. La versión de Java SE 8 pasa a ser LTS. Una versión de Java LTS o Long Term Support significa que Oracle garantiza que te dará soporte y actualizaciones para la versión durante 3 años, en cambio, para las versiones que no son LTS, Oracle dará soporte por tan solo 6 meses___. 
 
 El 20 de abril de 2009 Jonathan Schwartz, CEO de Sun, anunció la venta de Sun Microsystems a Oracle Corporation por unos 7.400 millones de dólares. Este acuerdo se alcanzó después de varias  semanas  de  rumores  de  venta  a  diferentes  compañías,  entre  ellas  IBM,  HP  y  Cisco Systems. El 21 de enero de 2010 la Unión Europea aprueba la compra.
 
 ### 1.2.1. Características del Lenguaje Java 
 
 El lenguaje Java muestra las siguientes características generales: 
-
 - **Sencillo:** Elimina la complejidad de los lenguajes como C y da paso al contexto de los lenguajes modernos orientados a objetos. Aunque la sintaxis de Java es muy similar a C y  C++,  que  son  lenguajes  a  los  que  una  gran  mayoría  de  programadores  están acostumbrados a emplear. 
 - **Orientado a Objetos:** La filosofía de programación orientada a objetos es diferente a la programación convencional (imperativa o procedural). Su nivel de abstracción facilita la creación  y  mantenimiento  de  programas.  Existen  muchas  referencias  que  dan  una introducción a esta forma de programar. 
 - **Independiente a la arquitectura y portable:** Al compilar un programa en Java, el código resultante es un tipo de código binario conocido como Java bytecodes. Este código es interpretado por diferentes computadoras de igual manera, por lo que únicamente hay que implementar un intérprete para cada plataforma. De esa manera Java logra ser un lenguaje que no depende de una arquitectura de ordenador específica. Como el código compilado de Java es interpretado, un programa compilado de Java puede ser utilizado por cualquier computadora que tenga implementado el intérprete de Java. 
-
 - **Robusto:** Java simplifica la gestión de la memoria dinámica. Por ejemplo, ya no es necesario la liberación explícita, el intérprete de Java lo lleva acabo automáticamente cuando detecta que una variable dinámica ya no es usada por el programa. Por otra parte, impide que un puntero Java apunte a una dirección de memoria no válida, los punteros (referencias) Java son seguros y deterministas: o bien apuntan a un elemento correctamente alojado en memoria o bien tienen el valor nulo. 
-
 Finalmente, el acceso a la memoria es supervisado por el intérprete de tal manera que no es posible acceder a zonas de memoria no autorizadas sin provocar un error. Por ejemplo, no es posible escribir fuera de los límites de un vector. 
-
 - **Seguro:** El sistema de Java tiene ciertas políticas que evitan que se puedan codificar virus con este lenguaje. Existen muchas restricciones, especialmente para los denominados Applets, que limitan lo que se puede y no puede hacer con los recursos críticos de una computadora. 
 - **Multitarea (Multithreaded):** Un lenguaje que soporta múltiples threads, hilos o tareas, es un lenguaje que puede ejecutar diferentes líneas de código al mismo tiempo. El soporte y la programación de hilos en Java están integrado en la propia sintaxis del lenguaje. 
-- **Dinámico:** En Java no es necesario cargar completamente el programa en memoria, sino que las clases compiladas pueden ser cargadas bajo demanda en tiempo de ejecución (dynamic binding). Esto proceso permite la carga de código bajo demanda, lo que es especialmente importante en los applets. 
+- **Dinámico:** En Java no es necesario cargar completamente el programa en memoria, sino que las clases compiladas pueden ser cargadas bajo demanda en tiempo de ejecución (dynamic binding). Esto proceso permite la carga de código bajo demanda, lo que es especialmente importante en los applets.
+
+<div align="center">
+  <img width="400px" src="https://www.campusmvp.es/recursos/image.axd?picture=/2019/1T/java-ventajas.png" >
+</div>
+ 
 ### 1.2.2. Mecanismo de Creación de un Programa Java 
 
-En  este  aspecto  la  principal  originalidad  de  Java  estriba  en  que  es  a  la  vez  compilado  e interpretado. Con el compilador de Java, el programa fuente (fichero con extensión .java) es traducido  a  un  lenguaje  intermedio  o  pseudocódigo  (no  es  código  máquina)  llamado  Java bytecodes generándose un programa compilado almacenado en un archivo con extensión .class. Este archivo puede ser posteriormente interpretado y ejecutado por el intérprete de Java (lo que se conoce como la Máquina Virtual Java o Java Virtual Machine). 
+__En  este  aspecto  la  principal  originalidad  de  Java  estriba  en  que  es  a  la  vez  compilado  e interpretado__. _Con el compilador de Java, el programa fuente (fichero con extensión .java) es traducido  a  un  lenguaje  intermedio  o  pseudocódigo  (no  es  código  máquina)  llamado  Java bytecodes generándose un programa compilado almacenado en un archivo con extensión .class. Este archivo puede ser posteriormente interpretado y ejecutado por el intérprete de Java (lo que se conoce como la Máquina Virtual Java o Java Virtual Machine)_. 
+
+<div align="center">
+  <img width="400px" src="https://oregoom.com/wp-content/uploads/2020/09/como-funciona-java-1024x576.jpg" >
+</div>
 
 Por eso Java es multiplataforma, ya que existe un intérprete para cada máquina diferente. Por tanto, la compilación se produce una vez y la interpretación cada vez que el programa se ejecuta. 
+
+<div align="center">
+  <img width="400px" src="https://oregoom.com/wp-content/uploads/2020/09/que-puedo-hacer-con-java-1024x576.jpg" >
+</div>
+
 Actualmente las máquinas virtuales modernas realizan una compilación JIT (Just In Time) en donde el bytecode no es interpretado, sino que se compila directamente a código máquina en tiempo de ejecución de acuerdo con la arquitectura (procesador y sistema operativo) en la que se ejecuta la máquina virtual. Esto permite conseguir velocidades de ejecución similares al C. En la práctica las máquinas virtuales suelen utilizar técnicas mixtas de interpretación/compilación JIT normalmente según la frecuencia de paso por un bytecode concreto. 
 
 Un programa Java puede funcionar como una aplicación independiente (por ejemplo, el entorno de desarrollo NetBeans) o como un Applet (contracción de la expresión little application), que es un pequeño programa que no se ejecuta de forma independiente. Los Applets de Java se pueden introducir o incrustar en una página de Web (empleando el lenguaje HTML), y con esto se puede tener un programa que puede ser ejecutado por cualquier persona que tenga un navegador compatible con Java. Aunque queda fuera del alcance de este manual, es necesario indicar que también pueden construirse un tercer tipo de aplicaciones: los denominados Servlets (contracción  de  la  expresión  server  application),  que  se  ejecutarían  en  servidores  web conectados a intranets o a internet. 
@@ -76,13 +104,12 @@ Pueden destacarse las siguientes ventajas en el empleo de Java como lenguaje de 
 - **Ahorro  de  recursos**:  Un  navegador  compatible  con  Java  deberá  ejecutar  cualquier programa  hecho  en  Java,  esto  ahorra  a  los  usuarios  tener  que  estar  insertando programas adicionales o plug-ins que necesitan emplear memoria adicional y espacio en disco. 
 - **Metodología OO**: Java es un lenguaje de programación orientado a objetos, y tiene todos los beneficios que ofrece esta metodología de programación: facilita la creación, el mantenimiento y la reutilización de código. 
 - **Menos  y  mejor  código**:  Comparaciones  de  métricas  de  programas  indican  que  un programa en escrito en Java es cuatro veces de menor tamaño que uno escrito en C++ y además favorece los buenos hábitos en la programación como, por ejemplo, la gestión de la memoria dinámica. 
-- **Gratuidad**: El kit de desarrollo Java es gratuito y puede descargarse desde la página oficial de Oracle.  
+- **Gratuidad**: El kit de desarrollo Java es gratuito y puede descargarse desde la página oficial de [OpenJDK](https://openjdk.java.net/).  
 
 ### 1.2.4. Inconvenientes del Lenguaje Java 
 
 El uso de Java también tiene algunos inconvenientes o limitaciones: 
-
-- **Mayor consumo memoria**: un programa Java consume más memoria por dos razones, es necesario cargar la máquina virtual y, en general, Java necesita más memoria para alojar los elementos de un programa que un programa similar hecho en un lenguaje nativo. 
+- **Mayor consumo memoria**: un programa Java consume más memoria por dos razones, es necesario cargar la máquina virtual y, en general, Java necesita más memoria para alojar los elementos de un programa que un programa similar hecho en un lenguaje nativo. __ESTE ASPECTO ES MUY IMPORTANTE EN EL DESARROLLO DE GRANDES 
 - **Mayor tiempo de carga**: la carga de la máquina virtual lleva tiempo y como la carga de las  clases  son  bajo  demanda  la  ejecución  al  principio  de  un  programa  Java  es relativamente lenta. 
 - **Integración  no  perfecta  con  el  sistema  operativo**: como  Java  y  sus  librerías  están diseñados para ser multiplataforma la integración con el sistema operativo en forma de extensiones al mismo no es sencilla y suele necesitar extensiones nativas que rompen la portabilidad. Por otro lado, exigen la presencia y carga de la máquina virtual por lo que no se suele utilizar como lenguaje para el desarrollo de elementos básicos de sistemas. 
 - **Es un lenguaje de programación**: El hecho de que Java sea un lenguaje de programación es otra gran limitación. Aunque sea orientado a objetos y “más sencillo” de aprender que C o C++, sigue siendo un lenguaje y por lo tanto aprenderlo no es tarea fácil. Especialmente para los programadores noveles. 
@@ -139,8 +166,6 @@ También  está  disponible  NetBeans  Platform;  una  base  modular  y  extensi
 
 Ambos productos son de código abierto y gratuitos para uso tanto comercial como no comercial. El código fuente está disponible para su reutilización de acuerdo con la Common Development and Distribution License ( CDDL) v1.0 and the GNU General Public License (GPL) v2. 
 
-[https://netbeans.apache.org/download/index.html ](https://netbeans.apache.org/download/index.html)
-
 ### 1.4.2. Eclipse 
 
 Eclipse es quizás el IDE (Entorno de desarrollo integrado) más popular. Está diseñado para Java, por lo que tiene un montón de características para el rápido desarrollo de aplicaciones con este lenguaje. Eclipse cuenta también con una comunidad de usuarios, extendiendo constantemente las áreas de aplicación cubiertas. 
@@ -163,15 +188,24 @@ Visual Studio Code es un editor de código fuente desarrollado por Microsoft par
 
 Visual Studio Code se basa en Electron, un framework que se utiliza para implementar Chromium y Node.js como aplicaciones para escritorio, que se ejecuta en el motor de diseño Blink. Aunque utiliza el framework Electron, el software no usa Atom y en su lugar emplea el mismo componente editor (Monaco) utilizado en Visual Studio Team Services (anteriormente llamado Visual Studio Online).
 
+### 1.4.4.1. Instalación y configuración de IDE´s
+
+El estudio y configuración de los IDE´s se realizará en otra repositorio, concretamente en __Entornos de Desarrollo__.
+
 ### 1.4.5. Ranking IDE
 
 Les dejo el ranking de IDE según los push que se realizan en github.
 
 <div align="center">
-  <a href="https://pypl.github.io/IDE/All.png" target="_blank" > <img width="400px" src="https://pypl.github.io/IDE/All.png" > </a>
+  <a href="https://pypl.github.io" target="_blank" > <img width="400px" src="https://pypl.github.io/IDE/All.png" > </a>
 </div>
 
 ## 1.5. Lenguajes de Programación más Populares  
+
+<div align="center">
+  <img width="400px" src="https://www.aeuroweb.com/wp-content/uploads/2017/10/13-trucos-SEO-para-mejorar-tu-ranking-en-Google-1030x539.jpg
+" >
+</div>
 
 ¿Cuáles son los lenguajes de programación más populares? Para contestar a esta pregunta podemos hacer uso de los índices **TIOBE, PYPL** (*PopularitY of Programming Language*) y **GitHut**. 
 
@@ -179,24 +213,25 @@ Les dejo el ranking de IDE según los push que se realizan en github.
 
 El **índice TIOBE** es una medida de popularidad de los lenguajes de programación, creado y mantenido por *TIOBE Company*. El índice es calculado por el número de resultados de búsqueda en navegadores web conteniendo el nombre del lenguaje. El índice cubre búsquedas en Google, Google  Blogs,  MSN,  Yahoo!,  Baidu,  Wikipedia  and  YouTube.  No  sólo  utiliza  el  número  de resultados de búsqueda en navegadores web, sino tiene en cuenta más elementos para calcular este índice, como cursos ofrecidos a través de internet,... El índice es actualizado una vez al mes. 
 
-[https://www.tiobe.com/tiobe-index ](https://www.tiobe.com/tiobe-index)
+[Ranking:](https://www.tiobe.com/tiobe-index)
 
 ### 1.5.2. PYPL Index 
 
 El **índice PYPL** es una página que mide la popularidad de todos los *lenguajes de programación* en función de tendencias. Usa *Goolge Trends* como fuente de datos. 
 
-[https://pypl.github.io/PYPL.html ](https://pypl.github.io/PYPL.html)
+[Ranking:](https://pypl.github.io/PYPL.html)
 
 ### 1.5.3. GitHut 
 
 **GitHut** cuenta y agrupa por lenguaje de programación el número de proyectos subidos a la plataforma de desarrollo *GitHub*[^5]. 
 
-[http://githut.info/ ](http://githut.info/)
+[Ranking:](http://githut.info/)
 
 ## 2. Bibliografía
 
 - [https://desarrolloweb.com/home/java ](https://desarrolloweb.com/home/java).
 - [https://www.arquitecturajava.com/ ](https://www.arquitecturajava.com/).
+- [https://oregoom.com/java/](https://oregoom.com/java/).
 - [Web Personal Joatham Pérez Expósito](https://jpexposito.com/ide/).
 
 </div>
