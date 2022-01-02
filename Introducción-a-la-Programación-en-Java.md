@@ -213,19 +213,19 @@ Les dejo el ranking de IDE según los push que se realizan en github.
 
 El **índice TIOBE** es una medida de popularidad de los lenguajes de programación, creado y mantenido por *TIOBE Company*. El índice es calculado por el número de resultados de búsqueda en navegadores web conteniendo el nombre del lenguaje. El índice cubre búsquedas en Google, Google  Blogs,  MSN,  Yahoo!,  Baidu,  Wikipedia  and  YouTube.  No  sólo  utiliza  el  número  de resultados de búsqueda en navegadores web, sino tiene en cuenta más elementos para calcular este índice, como cursos ofrecidos a través de internet,... El índice es actualizado una vez al mes. 
 
-[Ranking:](https://www.tiobe.com/tiobe-index)
+[Ranking TIOBE](https://www.tiobe.com/tiobe-index)
 
 ### 1.5.2. PYPL Index 
 
 El **índice PYPL** es una página que mide la popularidad de todos los *lenguajes de programación* en función de tendencias. Usa *Goolge Trends* como fuente de datos. 
 
-[Ranking:](https://pypl.github.io/PYPL.html)
+[Ranking PYPL Index](https://pypl.github.io/PYPL.html)
 
 ### 1.5.3. GitHut 
 
 **GitHut** cuenta y agrupa por lenguaje de programación el número de proyectos subidos a la plataforma de desarrollo *GitHub*[^5]. 
 
-[Ranking:](http://githut.info/)
+[Ranking GitHut](http://githut.info/)
 
 ## 2. Bibliografía
 
