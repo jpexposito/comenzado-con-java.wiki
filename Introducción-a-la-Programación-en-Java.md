@@ -197,7 +197,7 @@ El estudio y configuración de los IDE´s se realizará en otra repositorio, con
 Les dejo el ranking de IDE según los push que se realizan en github.
 
 <div align="center">
-  <a href="https://pypl.github.io" target="_blank" > <img width="400px" src="https://pypl.github.io/IDE/All.png" > </a>
+  <a href="https://pypl.github.io/IDE.html" target="_blank" > <img width="400px" src="https://pypl.github.io/IDE/All.png" > </a>
 </div>
 
 ## 1.5. Lenguajes de Programación más Populares  
